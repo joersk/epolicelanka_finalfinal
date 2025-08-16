@@ -1,0 +1,176 @@
+{
+  "navbar": {
+    "home": "Home",
+    "guidance": "User Guidance",
+    "complaint": "Submit Complaint",
+    "track": "Track Complaint",
+    "fine": "Pay Fine",
+    "clearance": "Clearance Certificate",
+    "account": "Account",
+    "login": "Login",
+    "signup": "Signup",
+    "logout": "Logout",
+    "hello": "Hello"
+  },
+  "homepage": {
+    "welcome": "Welcome to EPolice Lanka",
+    "subtitle": "A secure and modern platform for Sri Lankan citizens to lodge complaints, pay fines, and access police services online.",
+    "lodgeComplaint": {
+      "title": "Lodge a Complaint",
+      "desc": "Submit crime, traffic, or minor offence complaints online."
+    },
+    "trackComplaint": {
+      "title": "Track Complaint / Track Fine",
+      "desc": "View your complaint status and see all your past successful fine payments."
+    },
+    "payFine": {
+      "title": "Pay Fine",
+      "desc": "Settle police fines using your NIC and fine number."
+    },
+    "clearance": {
+      "title": "Clearance Certificate",
+      "desc": "Request your digital police clearance certificate."
+    }
+  },
+  "form": {
+    "full_name": "Full Name",
+    "age": "Age",
+    "gender": "Gender",
+    "male": "Male",
+    "female": "Female",
+    "other": "Other",
+    "home_address": "Home Address",
+    "id_number": "NIC / ID Number",
+    "phone_number": "Phone Number",
+    "religion": "Religion",
+    "nationality": "Nationality",
+    "occupation": "Occupation",
+    "work_address": "Work Address",
+    "marital_status": "Marital Status",
+    "married": "Married",
+    "single": "Single",
+    "grama_division": "Grama Niladhari Division",
+    "what_happened": "What happened?",
+    "when": "When?",
+    "where": "Where?",
+    "how_occurred": "How did it occur?",
+    "damage_value": "Damage Value",
+    "evidence": "Evidence / Witnesses",
+    "select_date": "Select Appointment Date",
+    "select_slot": "Select Time Slot",
+    "select_slot_option": "Choose a slot",
+    "slots_left": "slots left",
+    "no_slots": "No slots available for this date",
+    "upload_evidence": "Upload Evidence",
+    "submit": "Submit Complaint",
+    "submit_success": "Complaint submitted successfully!",
+    "submit_error": "Error submitting complaint. Try again.",
+    "select_slot_alert": "Please select a time slot",
+    "date_of_incident": "Date of Incident"
+  },
+  "crime_form": {
+    "title": "Crime Complaint Form",
+    "select_type": "Select Type of Crime Complaint",
+    "personal": "Personal/Body-related",
+    "property": "Property-related",
+    "kidnapping": "Kidnapping",
+    "serious_injuries": "Serious Injuries",
+    "attempted_murder": "Attempted Murder",
+    "rape": "Rape",
+    "child_abuse": "Child Abuse",
+    "illegal_demolition": "Illegal Demolition of Houses",
+    "forceful_acquisition": "Forceful Acquisition of Property",
+    "robbery": "Robbery",
+    "theft": "Theft"
+  },
+  "minor_form": {
+    "title": "Minor Offence Complaint Form",
+    "select_type": "Select Minor Offense Complaint Type",
+    "incident_type_label": "Select Type of Minor Offence",
+    "land_disputes": "Land disputes",
+    "financial_disputes": "Financial disputes",
+    "family_disputes": "Family-related disputes",
+    "domestic_violence": "Domestic violence",
+    "elder_abuse": "Elder abuse and neglect",
+    "worker_conflicts": "Conflicts between domestic workers and employers",
+    "submit_button": "Submit Minor Complaint"
+  },
+  "traffic_form": {
+    "title": "Traffic Complaint Form",
+    "select_type": "Select Traffic Complaint Type",
+    "road_accidents": "Road Traffic Accidents",
+    "reckless_driving": "Reckless or Dangerous Driving",
+    "illegal_parking": "Illegal Parking & Road Obstructions",
+    "rule_violations": "Traffic Rule Violations",
+    "fine_complaints": "Complaints about Traffic Fines & License Retrieval",
+    "submit_button": "Submit Traffic Complaint"
+  },
+  "trackComplaint": {
+    "loading": "Loading your complaints...",
+    "notFound": "No complaints found for your account.",
+    "title": "Your Submitted Complaints",
+    "complaint": "Complaint",
+    "viewAttachment": "View Attachment",
+    "none": "None",
+    "status": "Status",
+    "submittedAt": "Submitted At"
+  },
+  "trackOptions": {
+    "title": "Track Your Complaint or Traffic Fine",
+    "trackComplaint": "Track Complaint",
+    "trackFine": "Track Traffic Fine"
+  },
+  "complaintType": {
+    "pageTitle": "Lodge a Complaint",
+    "traffic": {
+      "title": "Traffic Complaints",
+      "description": "Report road accidents, traffic violations, and related incidents."
+    },
+    "crime": {
+      "title": "Crime Complaints",
+      "description": "Report criminal activities like theft, assault, or abuse."
+    },
+    "minor": {
+      "title": "Minor Offence Complaints",
+      "description": "Report land disputes, domestic issues, and other minor offences."
+    }
+  },
+  "payFine": {
+    "title": "Pay Fine",
+    "identityType": "Identity Type",
+    "nic": "NIC",
+    "passport": "Passport",
+    "identityNumber": "Identity Number",
+    "identityPlaceholder": "Enter NIC/Passport No",
+    "vehicleNumber": "Vehicle Number",
+    "vehiclePlaceholder": "Enter Vehicle No",
+    "searchButton": "Search Fines",
+    "searching": "Searching...",
+    "noFines": "No fines found.",
+    "payNow": "Pay Now",
+    "yes": "Yes",
+    "no": "No",
+    "historyTitle": "Payment History",
+    "loadingHistory": "Loading...",
+    "viewHistory": "View Fine Payment History",
+    "table": {
+      "fineId": "Fine ID",
+      "description": "Description",
+      "amount": "Amount (LKR)",
+      "issuedDate": "Issued Date",
+      "vehicleNo": "Vehicle No",
+      "violation": "Violation Type",
+      "court": "Court Required",
+      "action": "Action",
+      "paidDate": "Paid Date",
+      "paymentRef": "Payment Ref"
+    },
+    "noDescription": "No description",
+    "errors": {
+      "missingDetails": "Please enter all details.",
+      "searchFailed": "Failed to search fines.",
+      "paymentFailed": "Payment initiation failed. Please try again.",
+      "historyFailed": "Failed to fetch payment history."
+    }
+  }
+}
